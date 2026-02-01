@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Մալդիվներ | Շքեղ հանգիստ դրախտում</title>
+
+<meta name="description" content="Մալդիվներ՝ աշխարհի ամենագեղեցիկ հանգստավայրերից մեկը։ Իմացիր երբ գնալ, ինչ անել, որտեղ մնալ և որքան արժե այս շքեղ ճանապարհորդությունը։">
+<meta name="keywords" content="Մալդիվներ, Maldives, ճանապարհորդություն, տուրիզմ, շքեղ հանգիստ, կղզիներ">
+<meta name="robots" content="index, follow">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(120deg,#dff6ff,#ffffff);
+color:#333;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+position:relative;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.45);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+max-width:900px;
+}
+
+.hero h1{
+font-size:80px;
+margin:0;
+font-weight:900;
+letter-spacing:2px;
+}
+
+.hero p{
+font-size:24px;
+margin:20px 0;
+}
+
+.btn{
+background:#00c6ff;
+background:linear-gradient(90deg,#00c6ff,#0072ff);
+padding:15px 35px;
+border:none;
+border-radius:40px;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+/* sections */
+
+section{
+padding:90px 12%;
+}
+
+h2{
+font-size:48px;
+margin-bottom:20px;
+color:#0072ff;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:35px;
+margin-top:40px;
+}
+
+.card{
+background:rgba(255,255,255,0.7);
+backdrop-filter:blur(10px);
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-15px);
+}
+
+/* parallax */
+
+.parallax{
+height:450px;
+background:url("https://images.unsplash.com/photo-1540202404-1b927e27fa8b") center/cover fixed;
+border-radius:30px;
+}
+
+/* price */
+
+.price{
+font-size:28px;
+font-weight:700;
+color:#00aaff;
+}
+
+/* footer */
+
+footer{
+margin-top:80px;
+background:#0072ff;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="hero">
+<div class="hero-content">
+<h1>ՄԱԼԴԻՎՆԵՐ</h1>
+<p>Այն վայրը, որտեղ օվկիանոսը հանդիպում է դրախտին</p>
+<a href="#about"><button class="btn">Բացահայտիր հիմա</button></a>
+</div>
+</div>
+
+
+<section id="about">
+<h2>🌴 Ինչ են Մալդիվները?</h2>
+
+<p>
+Մալդիվները Հնդկական օվկիանոսում գտնվող շքեղ կղզային պետություն է,
+որը բաղկացած է ավելի քան <b>1,190 կղզուց</b>։  
+Այստեղ ամեն ինչ ստեղծված է կատարյալ հանգստի համար՝ փիրուզագույն ջուր,
+անսահման լողափեր, մասնավոր վիլլաներ և աշխարհի լավագույն հյուրանոցները։
+</p>
+
+<div class="grid">
+<div class="card">
+<h3>🌊 Բյուրեղյա ջուր</h3>
+<p>Տեսանելիությունը ջրի տակ հասնում է մինչև 40 մետր։ Իդեալական սուզվելու համար։</p>
+</div>
+
+<div class="card">
+<h3>☀️ Տաք եղանակ</h3>
+<p>Օդի միջին ջերմաստիճանը՝ 27-30°C ամբողջ տարվա ընթացքում։</p>
+</div>
+
+<div class="card">
+<h3>💎 Շքեղություն</h3>
+<p>Շատ հյուրանոցներ առաջարկում են ջրի վրա կառուցված վիլլաներ՝ սեփական լողավազանով։</p>
+</div>
+</div>
+</section>
+
+
+<section>
+<h2>📅 Երբ գնալ?</h2>
+
+<div class="grid">
+<div class="card">
+<h3>Դեկտեմբեր — Ապրիլ</h3>
+<p>Լավագույն սեզոնն է։ Արեւոտ օրեր, քիչ անձրև։</p>
+</div>
+
+<div class="card">
+<h3>Մայիս — Նոյեմբեր</h3>
+<p>Ավելի էժան գներ, բայց հնարավոր են կարճատև անձրևներ։</p>
+</div>
+</div>
+</section>
+
+
+<div class="parallax"></div>
+
+
+<section>
+<h2>🔥 Ինչ անել Մալդիվներում?</h2>
+
+<div class="grid">
+<div class="card">
+<h3>🤿 Սուզվել</h3>
+<p>Տես շնաձկներ, կրիաներ և հազարավոր գունավոր ձկներ։</p>
+</div>
+
+<div class="card">
+<h3>🚤 Նավով զբոսանք</h3>
+<p>Դիտիր դելֆիններին մայրամուտի ժամանակ։ Անմոռանալի տեսարան։</p>
+</div>
+
+<div class="card">
+<h3>💆 Spa հանգիստ</h3>
+<p>Աշխարհի լավագույն սպա կենտրոններից մի քանիսը գտնվում են հենց այստեղ։</p>
+</div>
+
+<div class="card">
+<h3>🍽 Ռեստորաններ ջրի տակ</h3>
+<p>Ճաշիր ապակե ռեստորանում՝ շրջապատված օվկիանոսով։</p>
+</div>
+</div>
+</section>
+
+
+<section>
+<h2>💰 Որքա՞ն արժե</h2>
+
+<div class="grid">
+<div class="card">
+<h3>✈️ Թռիչք</h3>
+<p class="price">$600 — $1200</p>
+</div>
+
+<div class="card">
+<h3>🏨 Հյուրանոց</h3>
+<p class="price">$150 — $1000 / գիշեր</p>
+</div>
+
+<div class="card">
+<h3>🍹 Սնունդ և ժամանց</h3>
+<p class="price">$40 — $200 / օր</p>
+</div>
+</div>
+</section>
+
+
+<section>
+<h2>😲 Հետաքրքիր փաստեր</h2>
+
+<div class="grid">
+<div class="card">
+<p>👉 Մալդիվները աշխարհի ամենացածրադիր երկրներից է։</p>
+</div>
+
+<div class="card">
+<p>👉 Որոշ լողափերում գիշերը ջուրը փայլում է կենսալուսավոր պլանկտոնի պատճառով։</p>
+</div>
+
+<div class="card">
+<p>👉 Այստեղ կա կղզի, որտեղ մեկ հյուրանոց է գտնվում։</p>
+</div>
+</div>
+</section>
+
+
+<footer>
+<h2>Պատրա՞ստ ես քո երազանքի ճանապարհորդությանը</h2>
+<p>Մալդիվները սպասում են քեզ 🌊</p>
+</footer>
+
+</body>
+</html>
+
